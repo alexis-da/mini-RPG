@@ -1,5 +1,5 @@
 <section id="form-edit">
-  <h1>Editer le personnage <?= $char['name'] ?></h1>
+  <h1>Editer le personnage <?= htmlspecialchars($char['name']) ?></h1>
 
   <form action="" method="post">
     <label for="name">Nom du personnage</label>
